@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กำแพงเพชร เมืองมรดกโลก | สื่อการเรียนรู้ประวัติศาสตร์ ม.3</title>
+    <!-- Google Fonts: Kanit and Sarabun -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700&family=Sarabun:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme"> <!-- Default to dark mode (ราตรีกาลชากังราว) -->
+    
+    <!-- Header & Navigation -->
+    <header class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="gold-text"><i class="fa-solid fa-gopuran"></i> KPTT</span> Heritage
+            </a>
+            <nav class="desktop-menu">
+                <a href="#geography" class="nav-link"><i class="fa-solid fa-map-location-dot"></i> ภูมิศาสตร์</a>
+                <a href="#governance" class="nav-link"><i class="fa-solid fa-building-columns"></i> การเมืองการปกครอง</a>
+                <a href="#history" class="nav-link"><i class="fa-solid fa-hourglass-half"></i> ประวัติศาสตร์</a>
+                <a href="#culture" class="nav-link"><i class="fa-solid fa-masks-theater"></i> ศิลปวัฒนธรรม</a>
+                <a href="#attractions" class="nav-link"><i class="fa-solid fa-monument"></i> แหล่งเรียนรู้</a>
+                <a href="#quiz-section" class="nav-link btn-quiz"><i class="fa-solid fa-graduation-cap"></i> แบบทดสอบ</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" title="เปลี่ยนธีม">
+                    <i class="fa-solid fa-sun icon-light"></i>
+                    <i class="fa-solid fa-moon icon-dark"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-trigger">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <span class="logo"><span class="gold-text"><i class="fa-solid fa-gopuran"></i> KPTT</span> Heritage</span>
+            <button class="close-drawer" id="close-drawer-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="drawer-links">
+            <a href="#geography" class="drawer-link"><i class="fa-solid fa-map-location-dot"></i> ภูมิศาสตร์</a>
+            <a href="#governance" class="drawer-link"><i class="fa-solid fa-building-columns"></i> การเมืองการปกครอง</a>
+            <a href="#history" class="drawer-link"><i class="fa-solid fa-hourglass-half"></i> ประวัติศาสตร์</a>
+            <a href="#culture" class="drawer-link"><i class="fa-solid fa-masks-theater"></i> ศิลปวัฒนธรรม</a>
+            <a href="#attractions" class="drawer-link"><i class="fa-solid fa-monument"></i> แหล่งเรียนรู้</a>
+            <a href="#quiz-section" class="drawer-link btn-quiz-mobile"><i class="fa-solid fa-graduation-cap"></i> แบบทดสอบวัดความรู้</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fa-solid fa-award"></i> สื่อการเรียนรู้สำหรับชั้นมัธยมศึกษาปีที่ 3</span>
+                <h1>กำแพงเพชร<br><span class="gold-text font-accent">เมืองมรดกโลก</span></h1>
+                <p class="hero-lead">ร่วมย้อนรอยอารยธรรมโบราณกว่า 600 ปี ศึกษาภูมิศาสตร์เมืองหน้าด่าน ยุทธศาสตร์การเมืองการปกครอง ศิลปวัฒนธรรมศิลาแลง และโบราณสถานระดับโลกที่ยังมีลมหายใจ</p>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">บทเรียนหลัก</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">11</span>
+                        <span class="stat-label">อำเภอการปกครอง</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">UNESCO</span>
+                        <span class="stat-label">มรดกโลกวัฒนธรรม</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <a href="#geography" class="btn-primary">เริ่มต้นเรียนรู้ <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#quiz-section" class="btn-secondary">ทำแบบทดสอบ ม.3 <i class="fa-solid fa-circle-play"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="image-frame">
+                    <img src="assets/images/hero_banner.png" alt="อุทยานประวัติศาสตร์กำแพงเพชร ศิลาแลงโบราณกาล" class="glow-on-hover">
+                    <div class="image-caption"><i class="fa-solid fa-camera"></i> วัดพระแก้ว อุทยานประวัติศาสตร์กำแพงเพชร</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#geography"><i class="fa-solid fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Main Content Layout -->
+    <main class="content-container">
+
+        <!-- SECTION 1: Geography -->
+        <section id="geography" class="lesson-section scroll-spy-section">
+            <div class="section-header">
+                <div class="section-number">01</div>
+                <h2>ด้านที่ 1: ภูมิศาสตร์จังหวัดกำแพงเพชร</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="grid-2col">
+                <div class="content-left">
+                    <p class="intro-text">
+                        น้องๆ ม.3 ทราบหรือไม่ครับว่า <strong>"สภาพภูมิประเทศ"</strong> และ <strong>"ตำแหน่งที่ตั้ง"</strong> คือปัจจัยสำคัญอันดับหนึ่งที่กำหนดความรุ่งเรืองและบทบาทของกำแพงเพชรมาตั้งแต่อดีตจนถึงปัจจุบัน
+                    </p>
+                    
+                    <div class="interactive-card">
+                        <h3 class="card-subtitle"><i class="fa-solid fa-earth-asia"></i> ลักษณะภูมิประเทศแบ่งออกเป็น 3 เขตหลัก</h3>
+                        <ul class="styled-list">
+                            <li>
+                                <strong>1. เขตภูเขาสูงทางทิศตะวันตก:</strong> เป็นพื้นที่เทือกเขาถนนธงชัยที่สลับซับซ้อน ปกคลุมด้วยป่าไม้สมบูรณ์ มีอุทยานแห่งชาติคลองลานและอุทยานแห่งชาติแม่วงก์ เป็นแหล่งต้นน้ำสายสำคัญ
+                            </li>
+                            <li>
+                                <strong>2. เขตที่ราบลุ่มแม่น้ำปิง:</strong> แม่น้ำปิงไหลผ่านผ่ากลางจังหวัดยาวกว่า 104 กม. ก่อให้เกิดที่ราบตะกอนน้ำพา (Alluvial Plain) ที่ดินมีความอุดมสมบูรณ์สูง เหมาะแก่การเพาะปลูกพืชเศรษฐกิจ
+                            </li>
+                            <li>
+                                <strong>3. เขตที่ราบลอนลูกคลื่นฝั่งตะวันออก:</strong> เป็นพื้นที่ราบสลับโคกเนินเตี้ยๆ เหมาะสำหรับปลูกพืชไร่ เช่น มันสำปะหลัง อ้อย และข้าวโพด
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="vocab-box">
+                        <span class="vocab-title"><i class="fa-solid fa-book-open"></i> คลังคำศัพท์วิชาภูมิศาสตร์ (ม.3)</span>
+                        <div class="vocab-item">
+                            <span class="vocab-term">ศิลาแลง (Laterite)</span>
+                            <span class="vocab-def">ดินเหนียวสีแดงส้มที่มีธาตุเหล็กและอะลูมิเนียมสูง เกิดในภูมิอากาศร้อนชื้น เมื่ออยู่ในดินจะอ่อนนิ่ม ขุดและตัดแต่งได้ง่าย แต่เมื่อขุดขึ้นมาตากแดดและสัมผัสอากาศจะเกิดปฏิกิริยาเคมีทำให้แข็งตัวแกร่งคล้ายหิน จึงนิยมนำมาใช้เป็นวัสดุก่อสร้างฐานรากโบราณสถาน</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-right">
+                    <div class="image-showcase">
+                        <img src="assets/images/geography_illustration.png" alt="ภูมิประเทศแม่น้ำปิงและทิวเขาตะวันตก" class="themed-image">
+                        <div class="showcase-card">
+                            <h4><i class="fa-solid fa-gem"></i> ทรัพยากรธรรมชาติและพลังงานที่สำคัญ</h4>
+                            <p><strong>• แหล่งน้ำมันดิบสิริกิติ์ (อ.ลานกระบือ):</strong> แหล่งน้ำมันดิบบนบกที่ใหญ่ที่สุดในประเทศไทย ถือเป็นแหล่งพลังงานหลักที่สร้างรายได้มหาศาลให้กับประเทศ</p>
+                            <p><strong>• ดินปิงปนทราย:</strong> ดินตะกอนแม่น้ำปิงช่วยระบายน้ำได้ดีและมีแร่ธาตุอุดมสมบูรณ์ ส่งผลให้ <strong>"กล้วยไข่กำแพงเพชร"</strong> มีชื่อเสียงระดับโลกในด้านผิวบาง สีเหลืองทองอร่าม และรสหวานหอม</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="geography-neighbors">
+                <h3><i class="fa-solid fa-arrows-to-dot"></i> อาณาเขตติดต่อและทิศทางยุทธศาสตร์</h3>
+                <div class="neighbors-grid">
+                    <div class="neighbor-card">
+                        <span class="direction">ทิศเหนือ</span>
+                        <span class="province">ตาก & สุโขทัย</span>
+                        <p>เชื่อมโยงเส้นทางสายวัฒนธรรมราชธานีสุโขทัยโบราณ</p>
+                    </div>
+                    <div class="neighbor-card">
+                        <span class="direction">ทิศตะวันออก</span>
+                        <span class="province">พิจิตร & พิษณุโลก</span>
+                        <p>พื้นที่เกษตรกรรมและลุ่มน้ำยม-น่าน</p>
+                    </div>
+                    <div class="neighbor-card">
+                        <span class="direction">ทิศใต้</span>
+                        <span class="province">นครสวรรค์</span>
+                        <p>ปากน้ำโพ ประตูเชื่อมต่อลงสู่ภาคกลางและกรุงเทพฯ</p>
+                    </div>
+                    <div class="neighbor-card">
+                        <span class="direction">ทิศตะวันตก</span>
+                        <span class="province">ตาก (ป่าลึกชายแดน)</span>
+                        <p>แนวเทือกเขาธรรมชาติตะวันตก กั้นแดนไปสู่ประเทศเมียนมา</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Governance -->
+        <section id="governance" class="lesson-section scroll-spy-section">
+            <div class="section-header">
+                <div class="section-number">02</div>
+                <h2>ด้านที่ 2: การเมืองการปกครอง</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="grid-2col">
+                <div class="content-left">
+                    <p class="intro-text">
+                        โครงสร้างทางการเมืองการปกครองของกำแพงเพชรในปัจจุบัน มีรากฐานและบทบาทสืบเนื่องมาจากหน้าที่ <strong>"เมืองหน้าด่านทางยุทธศาสตร์"</strong> ในอดีต
+                    </p>
+
+                    <div class="interactive-card gold-border">
+                        <h3><i class="fa-solid fa-shield-halved"></i> จาก "เมืองหน้าด่านยุทธศาสตร์" สู่ปัจจุบัน</h3>
+                        <p>ในสมัยสุโขทัยและอยุธยา กำแพงเพชรถูกจัดตั้งให้เป็น <strong>"เมืองหน้าด่าน" (Border Town)</strong> หรือ <strong>"เมืองลูกหลวง"</strong> คอยทำหน้าที่ป้อมปราการสกัดกั้นทัพข้าศึกที่จะยกมาจากทางตะวันตกหรือทางใต้เพื่อไปตีกรุงสุโขทัย ด้วยชัยภูมิที่มีแม่น้ำปิงขวางกั้น ทำให้ข้าศึกตียาก เมืองนี้จึงได้ชื่อว่า "กำแพงเพชร" ซึ่งแปลว่า <strong>กำแพงที่แข็งแกร่งดุจเพชร</strong></p>
+                        
+                        <div class="example-box">
+                            <span class="example-title"><i class="fa-solid fa-lightbulb"></i> ตัวอย่างชี้ชัดทางรัฐศาสตร์:</span>
+                            <p>ความหมายของ <strong>"เมืองลูกหลวง"</strong> คือเมืองหน้าด่านรายรอบราชธานี 4 ทิศ ที่กษัตริย์จะส่งพระโอรสหรือเชื้อพระวงศ์ชั้นสูงไปปกครอง เพื่อฝึกการบริหารราชการแผ่นดินและเพื่อควบคุมกำลังพลในการป้องกันเมืองหลวงนั่นเองครับ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-right">
+                    <h3><i class="fa-solid fa-map-location"></i> เจาะลึกโครงสร้างการปกครอง 11 อำเภอ</h3>
+                    <p class="instruction-text"><i class="fa-solid fa-hand-pointer"></i> คลิกเลือกอำเภอเพื่อดูประเด็นเด่นและจุดยุทธศาสตร์ย่อย</p>
+                    
+                    <div class="district-explorer">
+                        <div class="district-list">
+                            <button class="district-btn active" data-district="muang">อ.เมืองกำแพงเพชร</button>
+                            <button class="district-btn" data-district="lankrabue">อ.ลานกระบือ</button>
+                            <button class="district-btn" data-district="khlonglan">อ.คลองลาน</button>
+                            <button class="district-btn" data-district="khanu">อ.ขาณุฯ</button>
+                            <button class="district-btn" data-district="others">อีก 7 อำเภอ</button>
+                        </div>
+                        <div class="district-content" id="district-info">
+                            <!-- Dynamically loaded via JS -->
+                            <h4>อำเภอเมืองกำแพงเพชร</h4>
+                            <p class="highlight-text">ศูนย์กลางการเมือง การบริหาร และการท่องเที่ยวเชิงวัฒนธรรม</p>
+                            <p>เป็นที่ตั้งของศาลากลางจังหวัด โบราณสถานมรดกโลกที่หนาแน่นที่สุด ทั้งฝั่งนครชุมและชากังราว มีระบบเศรษฐกิจและการศึกษาของจังหวัดมารวมกันที่นี่</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: History -->
+        <section id="history" class="lesson-section scroll-spy-section">
+            <div class="section-header">
+                <div class="section-number">03</div>
+                <h2>ด้านที่ 3: ประวัติศาสตร์เมืองกำแพงเพชร</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p class="intro-text text-center max-w-800">
+                ประวัติศาสตร์กำแพงเพชรเต็มไปด้วยสีสันและการสลับอำนาจของเมืองโบราณคู่แฝดสองฝั่งน้ำปิง นั่นคือ <strong>"เมืองนครชุม" (ฝั่งตะวันตก)</strong> และ <strong>"เมืองชากังราว" (ฝั่งตะวันออก)</strong>
+            </p>
+
+            <!-- Interactive Timeline -->
+            <div class="timeline-container">
+                <div class="timeline-navigation">
+                    <button class="timeline-nav-btn active" data-time="t1">พุทธศตวรรษที่ 16-17</button>
+                    <button class="timeline-nav-btn" data-time="t2">พ.ศ. 1900 (ยุคพญาลิไท)</button>
+                    <button class="timeline-nav-btn" data-time="t3">ยุคอยุธยา-รัตนโกสินทร์</button>
+                    <button class="timeline-nav-btn" data-time="t4">พ.ศ. 2534 (มรดกโลก)</button>
+                </div>
+                
+                <div class="timeline-content-wrapper">
+                    <div class="timeline-content active" id="t1">
+                        <div class="timeline-card">
+                            <span class="timeline-tag">การตั้งบ้านแปงเมืองแรกเริ่ม</span>
+                            <h3>ยุคกำเนิด "เมืองไตรตรึงษ์" และตำนานท้าวแสนปม</h3>
+                            <p>เมืองไตรตรึงษ์ตั้งอยู่ทางใต้ของตัวเมืองกำแพงเพชรในปัจจุบัน ถือเป็นเมืองโบราณยุคแรกที่รับอิทธิพลวัฒนธรรมขอม-ทวารวดี มีการเล่าขานตำนานพื้นบ้านเรื่อง "ท้าวแสนปม" ชายหนุ่มผู้มีปุ่มปมเต็มตัวที่แต่งงานกับพระธิดาเจ้าเมืองด้วยโชคชะตาและการทายปริศนา และต่อมาได้สถาปนาตนเป็นกษัตริย์ในยุคสุโขทัยตอนต้น</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-content" id="t2">
+                        <div class="timeline-card">
+                            <span class="timeline-tag">พญาลิไทและความรุ่งเรืองทางพุทธศาสนา</span>
+                            <h3>สถาปนา "นครชุม" และศิลาจารึกนครชุม หลักที่ 3</h3>
+                            <p>ในปี พ.ศ. 1900 <strong>พระมหาธรรมราชาที่ 1 (พญาลิไท)</strong> แห่งสุโขทัย เสด็จมาสถาปนาพระบรมสารีริกธาตุจากลังกาไว้ที่วัดพระบรมธาตุนครชุม และโปรดเกล้าฯ ให้ปลูกต้นพระศรีมหาโพธิ์ ถือเป็นช่วงเวลาที่พุทธศาสนาแบบลังกาวงศ์เจริญรุ่งเรืองที่สุดในกำแพงเพชร เหตุการณ์นี้ถูกบันทึกไว้อย่างชัดเจนใน <strong>"ศิลาจารึกนครชุม"</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-content" id="t3">
+                        <div class="timeline-card">
+                            <span class="timeline-tag">สืบสานอำนาจทางยุทธศาสตร์</span>
+                            <h3>"ชากังราว" ฐานทัพแกร่งยุคอยุธยา และเสด็จประพาสต้น ร.5</h3>
+                            <p>ต่อมาเมืองย้ายมาฝั่งตะวันออกในชื่อ "ชากังราว" (ตัวเมืองกำแพงเพชรในปัจจุบัน) เพื่อความได้เปรียบทางภูมิศาสตร์ในการสู้ศึก ในยุคอยุธยาเป็นเมืองหน้าด่านแกร่งจนอยุธยาต้องยกทัพมาล้อมปราบหลายครั้ง และใน พ.ศ. 2449 พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยูู่หัว (ร.5) เสด็จประพาสต้นมาที่นี่ ทรงจารึกรายละเอียดบ้านเมืองและวัฒนธรรมท้องถิ่นไว้อย่างมีคุณค่ายิ่ง</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-content" id="t4">
+                        <div class="timeline-card">
+                            <span class="timeline-tag">ความภาคภูมิใจระดับนานาชาติ</span>
+                            <h3>ขึ้นทะเบียนเป็น "มรดกโลกทางวัฒนธรรม" โดย UNESCO</h3>
+                            <p>วันที่ 12 ธันวาคม พ.ศ. 2534 องค์การยูเนสโก (UNESCO) ได้ประกาศขึ้นทะเบียน <strong>อุทยานประวัติศาสตร์กำแพงเพชร</strong> เป็นมรดกโลกทางวัฒนธรรม ภายใต้กลุ่ม "เมืองประวัติศาสตร์สุโขทัยและเมืองบริวาร" ร่วมกับสุโขทัยและศรีสัชนาลัย ยืนยันถึงคุณค่าความสมบูรณ์แบบของสถาปัตยกรรมดิน ศิลาแลง และผังเมืองที่ยอดเยี่ยม</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="did-you-know">
+                <div class="dyk-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                <div class="dyk-content">
+                    <h4>เรื่องน่ารู้สำหรับ ม.3: ทำไมเมืองชากังราวถึงเอาชนะใจผู้สร้างเมืองในอดีตได้?</h4>
+                    <p>เพราะเมืองนครชุมตั้งอยู่ริมฝั่งตะวันตกซึ่งเป็นดินตะกอนทรายริมแม่น้ำ มีความเสี่ยงต่อการถูกแม่น้ำปิงกัดเซาะตลิ่งพังทลายง่าย (ปัจจุบันโบราณสถานนครชุมจมหายใต้แม่น้ำเป็นจำนวนมาก) ช่างโบราณจึงเลือกสร้างป้อมปราการและวัดขนาดใหญ่อย่างประณีตบนเนินดินที่มั่นคงฝั่งตะวันออก (ชากังราว) ซึ่งมีความเสถียรและทนทานกว่านั่นเอง!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: Art & Culture -->
+        <section id="culture" class="lesson-section scroll-spy-section">
+            <div class="section-header">
+                <div class="section-number">04</div>
+                <h2>ด้านที่ 4: ศิลปวัฒนธรรมประเพณี</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="grid-2col">
+                <div class="content-left">
+                    <p class="intro-text">
+                        วัฒนธรรมประเพณีและงานศิลปหัตถกรรมของกำแพงเพชรสะท้อนถึงการผสมผสานความศรัทธาในพระพุทธศาสนาและความอุดมสมบูรณ์ทางเกษตรกรรม
+                    </p>
+
+                    <div class="interactive-card">
+                        <h3><i class="fa-solid fa-flag"></i> ประเพณีที่สืบทอดมารุ่นต่อรุ่น</h3>
+                        <div class="accordion-item">
+                            <button class="accordion-title active"><i class="fa-solid fa-fire-burner"></i> ประเพณีนบพระ-เล่นเพลง (วันมาฆบูชา)</button>
+                            <div class="accordion-content" style="display: block;">
+                                <p><strong>ที่มาโบราณ:</strong> "นบพระ" คือคำโบราณแปลว่ากราบไหว้พระบรมสารีริกธาตุ เมื่อถึงวันเพ็ญเดือนสาม ประชาชนจะแห่ขบวนข้ามแม่น้ำปิงไปวัดพระบรมธาตุนครชุม และเมื่อคนมารวมตัวกันมากๆ ตกเย็นหลังทำบุญจึงร้องเพลงโต้ตอบกัน เรียกว่า "เล่นเพลง" ปัจจุบันกลายเป็นงานยิ่งใหญ่จำลองขบวนพยุหยาตราพญาลิไท</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-title"><i class="fa-solid fa-cookie"></i> งานประเพณีสารทไทยกล้วยไข่</button>
+                            <div class="accordion-content">
+                                <p>จัดขึ้นในช่วงแรม 15 ค่ำ เดือน 10 เพื่อเฉลิมฉลองฤดูกาลเก็บเกี่ยวผลผลิต มีการกวน "กระยาสารท" ซึ่งเป็นขนมหวานดั้งเดิม ทานคู่กับ "กล้วยไข่เมืองกำแพงเพชร" รสชาติเข้มข้นกลมกล่อม หวานมันเหนียวแน่นเข้ากันได้อย่างมหัศจรรย์</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-right">
+                    <div class="image-showcase">
+                        <img src="assets/images/culture_illustration.png" alt="ประเพณีนบพระเล่นเพลงโบราณกาล" class="themed-image">
+                        <div class="showcase-card gold-bg">
+                            <h4><i class="fa-solid fa-scroll"></i> เอกลักษณ์ศิลปกรรมสถาปัตยกรรมช่างกำแพงเพชร</h4>
+                            <p><strong>• ศิลปะการแกะสลักศิลาแลงก้อนเดี่ยว:</strong> เช่น เสาประธานกลมในวัดพระนอน ขุดสกัดจากดินลูกรังและแกะให้เป็นเสาหินขนาดใหญ่เพียงก้อนเดียว ไม่มีรอยต่อ สะท้อนถึงความมุมานะและทักษะช่างชั้นเลิศ</p>
+                            <p><strong>• พระพุทธรูปเกศบัวตูม:</strong> ศิลปะสกุลช่างกำแพงเพชรมีหน้าแป้น หน้าผากกว้าง ขมวดพระเกศาเรียวเล็กแบบเกศบัวตูม ถือเป็นลายเซ็นทางศิลปะที่งดงามโดดเด่นจากศิลปะสุโขทัยทั่วไป</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Attractions & Learning Resources -->
+        <section id="attractions" class="lesson-section scroll-spy-section">
+            <div class="section-header">
+                <div class="section-number">05</div>
+                <h2>ด้านที่ 5: แหล่งเรียนรู้และแหล่งท่องเที่ยว</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p class="intro-text text-center max-w-800">
+                เรียนประวัติศาสตร์จะสนุกที่สุดเมื่อเราได้สัมผัสพื้นที่จริง! นี่คือแหล่งเรียนรู้สำคัญที่น้องๆ ม.3 ควรหาโอกาสไปท่องเที่ยวทัศนศึกษา
+            </p>
+
+            <!-- Learning Resources Cards Grid -->
+            <div class="places-grid">
+                <!-- Card 1 -->
+                <div class="place-card">
+                    <div class="place-icon"><i class="fa-solid fa-gopuran"></i></div>
+                    <h3>อุทยานประวัติศาสตร์กำแพงเพชร (UNESCO)</h3>
+                    <p class="place-location"><i class="fa-solid fa-location-dot"></i> ต.หนองปลิง อ.เมืองฯ</p>
+                    <p class="place-desc">แบ่งออกเป็นสองเขตเด่นคือ <strong>"เขตภายในกำแพงเมือง"</strong> (วัดพระแก้ว วัดพระธาตุ) และ <strong>"เขตอรัญญิก"</strong> หรือวัดป่าตั้งอยู่บนเนินเขาลูกรังที่อุดมไปด้วยวัดศิลาแลงโบราณอันเงียบสงบ</p>
+                    <div class="highlight-tag">มรดกโลกทางวัฒนธรรม</div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="place-card">
+                    <div class="place-icon"><i class="fa-solid fa-mountain"></i></div>
+                    <h3>อุทยานแห่งชาติคลองลาน</h3>
+                    <p class="place-location"><i class="fa-solid fa-location-dot"></i> อ.คลองลาน</p>
+                    <p class="place-desc">ศึกษาภูมิศาสตร์และระบบนิเวศต้นน้ำ มี <strong>"น้ำตกคลองลาน"</strong> น้ำตกหน้าผาหินขนาดใหญ่สูงกว่า 100 เมตร ตลอดจนเรียนรู้วิถีชีวิตชาติพันธุ์ในอดีต</p>
+                    <div class="highlight-tag">ธรรมชาติอุดมสมบูรณ์</div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="place-card">
+                    <div class="place-icon"><i class="fa-solid fa-masks-theater"></i></div>
+                    <h3>พิพิธภัณฑสถานแห่งชาติ กำแพงเพชร</h3>
+                    <p class="place-location"><i class="fa-solid fa-location-dot"></i> ใกล้วัดพระแก้ว อ.เมืองฯ</p>
+                    <p class="place-desc">แหล่งรวบรวมโบราณวัตถุชิ้นเอกรอบจังหวัด ไฮไลต์คือ <strong>"เทวรูปพระอิศวรสำริดโบราณ"</strong> ขนาดใหญ่ที่สุดในไทย จารึกประวัติศาสตร์การประดิษฐานลัทธิไศวนิกายในอาณาจักรโบราณ</p>
+                    <div class="highlight-tag">คลังโบราณวัตถุชิ้นเอก</div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="place-card">
+                    <div class="place-icon"><i class="fa-solid fa-temperature-three-quarters"></i></div>
+                    <h3>บ่อน้ำพุร้อนพระร่วง</h3>
+                    <p class="place-location"><i class="fa-solid fa-location-dot"></i> ต.ลานดอกไม้ อ.เมืองฯ</p>
+                    <p class="place-desc">บ่อน้ำร้อนธรรมชาติอุณหภูมิเฉลี่ย 47-65 องศาเซลเซียส ไม่มีกลิ่นกำมะถันรุนแรง เหมาะกับการอาบน้ำแร่เพื่อสุขภาพ เป็นแหล่งเรียนรู้ความรู้ทางธรณีวิทยาเรื่องรอยเลื่อนและพลังงานความร้อนใต้พิภพ</p>
+                    <div class="highlight-tag">ธรณีวิทยา & พักผ่อน</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ STATION SECTION -->
+        <section id="quiz-section" class="lesson-section quiz-container scroll-spy-section">
+            <div class="quiz-badge-header">
+                <img src="assets/images/quiz_badge.png" alt="ตราเกียรติยศผู้เรียนรู้มรดกโลก" class="quiz-badge-img">
+            </div>
+            <div class="section-header text-center">
+                <h2>ด่านทดสอบความรู้: "ยอดนักประวัติศาสตร์ ม.3"</h2>
+                <p class="sub-intro">หลังจากเรียนรู้ไปครบทั้ง 5 ด้านแล้ว มาร่วมทำข้อสอบวัดระดับความรู้ 5 ข้อเพื่อรับใบประกาศกันเถอะ!</p>
+            </div>
+
+            <!-- Quiz Play Area -->
+            <div class="quiz-card" id="quiz-card">
+                <div class="quiz-progress-bar">
+                    <div class="progress-fill" id="progress-fill" style="width: 0%;"></div>
+                </div>
+                <div class="quiz-stats-header">
+                    <span class="quiz-question-num" id="question-num">ข้อที่ 1/5</span>
+                    <span class="quiz-score-live" id="score-live">คะแนน: 0</span>
+                </div>
+                
+                <div class="quiz-question" id="quiz-question-text">
+                    <!-- Loaded dynamically via JavaScript -->
+                    ข้อใดกล่าวถึงคุณสมบัติของ "ศิลาแลง" ได้ถูกต้อง?
+                </div>
+
+                <div class="quiz-options" id="quiz-options-container">
+                    <!-- Option buttons loaded dynamically -->
+                </div>
+
+                <!-- Live Feedback Box -->
+                <div class="quiz-feedback hidden" id="quiz-feedback-box">
+                    <h4 id="feedback-title"><i class="fa-solid fa-check"></i> ถูกต้อง!</h4>
+                    <p id="feedback-text">คำอธิบายเพิ่มเติม...</p>
+                    <button class="btn-next" id="btn-next-question">ข้อต่อไป <i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Quiz Results Area (Initial Hidden) -->
+            <div class="quiz-result-screen hidden" id="quiz-result-screen">
+                <div class="result-icon animate-bounce"><i class="fa-solid fa-trophy"></i></div>
+                <h3>ยินดีด้วย! น้องทำบทเรียนสำเร็จแล้ว</h3>
+                <p class="score-text">คะแนนที่ได้: <span id="final-score" class="gold-text">0/5</span></p>
+                <p class="result-message" id="result-message">ข้อความชื่นชม...</p>
+                
+                <!-- Certificate Wrapper -->
+                <div class="certificate-wrapper" id="certificate-box">
+                    <div class="certificate-border">
+                        <div class="cert-decor top-left"></div>
+                        <div class="cert-decor top-right"></div>
+                        <div class="cert-decor bottom-left"></div>
+                        <div class="cert-decor bottom-right"></div>
+                        
+                        <div class="certificate-body">
+                            <span class="cert-title">เกียรติบัตรผู้ผ่านการเรียนรู้</span>
+                            <span class="cert-subtitle">วิชาประวัติศาสตร์ "กำแพงเพชร เมืองมรดกโลก"</span>
+                            <span class="cert-presented">มอบให้เพื่อแสดงว่า</span>
+                            <span class="student-name-field" id="cert-student-name">ผู้เรียนรู้ยอดเยี่ยม ม.3</span>
+                            <p class="cert-achievement">ได้ผ่านกระบวนการศึกษาและทำแบบทดสอบครบถ้วนตามหลักเกณฑ์ ด้วยคะแนนเต็มเปี่ยม</p>
+                            
+                            <div class="cert-footer">
+                                <div class="cert-signature-box">
+                                    <span class="signature">KPTT Heritage</span>
+                                    <span class="sign-title">ผู้ประเมินระบบการเรียนรู้</span>
+                                </div>
+                                <div class="cert-stamp">
+                                    <img src="assets/images/quiz_badge.png" alt="ตราปั๊มทองคำ">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button class="btn-primary" id="btn-restart-quiz"><i class="fa-solid fa-rotate-left"></i> ทำแบบทดสอบอีกครั้ง</button>
+                    <button class="btn-secondary" id="btn-print-cert"><i class="fa-solid fa-download"></i> ดาวน์โหลดเกียรติบัตร (พิมพ์หน้าจอ)</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3><span class="gold-text"><i class="fa-solid fa-gopuran"></i> KPTT</span> Heritage Portal</h3>
+                <p>สื่อการเรียนการสอนรายวิชาประวัติศาสตร์ ม.3 เรื่อง "กำแพงเพชร เมืองมรดกโลก" เพื่อเป็นแนวทางการศึกษาค้นคว้าประวัติศาสตร์ท้องถิ่นที่มีความสำคัญในระดับสากล</p>
+            </div>
+            <div class="footer-links">
+                <h4>หมวดหมู่เนื้อหา</h4>
+                <a href="#geography">1. ภูมิศาสตร์กำแพงเพชร</a>
+                <a href="#governance">2. การเมืองการปกครอง</a>
+                <a href="#history">3. ประวัติศาสตร์เมืองโบราณ</a>
+                <a href="#culture">4. ศิลปวัฒนธรรมประเพณี</a>
+                <a href="#attractions">5. แหล่งเรียนรู้ทางวิชาการ</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 พัฒนาสื่อการสอนโดยระบบเขียนโค้ดอัจฉริยะ คู่คิดครูไทย - นำส่งไปยังโครงการ https://github.com/keawmanee535-del/keawmanee535-del.github.io.git</p>
+        </div>
+    </footer>
+
+    <!-- Name Prompt Modal (For Certificate customization) -->
+    <div class="modal-overlay hidden" id="name-modal">
+        <div class="modal-box">
+            <h3>กรอกชื่อของน้องเพื่อใส่ในเกียรติบัตร</h3>
+            <p>กรอกชื่อ-นามสกุลจริง เพื่อระบบเขียนลงใบประกาศนียบัตรทองคำ</p>
+            <input type="text" id="input-student-name" placeholder="เด็กหญิง/เด็กชาย ใจเรียนรู้ แสนขยัน" class="modal-input">
+            <button class="btn-primary" id="btn-submit-name">บันทึกชื่อและรับเกียรติบัตร</button>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top-btn" title="กลับขึ้นไปด้านบน">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Main JavaScript File -->
+    <script src="app.js"></script>
+</body>
+</html>
